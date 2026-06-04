@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = "==3.14.*"
 
 dependencies = [
-    "phoenix6>=26.1.0",
+    "phoenix6>=26.3.0",
     "photonlibpy~=2026.3.1",
     "robotpy>=2026.2.2",
     "robotpy-apriltag>=2026.2.1",
@@ -19,8 +19,8 @@ dependencies = [
     "robotpy-pathplannerlib>=2026.1.2",
     #"robotpy-pykit==1.0.3",
     "robotpy-pykit-watch>=1.0.0",
-    "robotpy-navx>=2026.0.0",
-    "robotpy-rev>=2026.0.1",
+    "robotpy-navx>=2026.0.1.1",
+    "robotpy-rev>=2026.0.4",
     "wpilib>=2026.2.1",
     "robotpy-commands-v2>=2026.2.1",
     "robotpy-halsim-ws",
@@ -37,10 +37,10 @@ dependencies = [
 
 [dependency-groups]
 dev = [
-    "coverage>=7.13.1",
-    "mypy>=1.19.1",
-    "pre-commit>=4.5.0",
-    "ruff>=0.15",
+    "coverage>=7.14.1",
+    "mypy>=2.1.0",
+    "pre-commit>=4.6.0",
+    "ruff>=0.15.15",
     "pytest-dependency",
     "pytest-order",
     "pyfrc",
